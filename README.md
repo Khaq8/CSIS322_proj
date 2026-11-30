@@ -33,6 +33,7 @@ A TCP-based quiz application with one server and three clients. Players connect 
 
 - [Git](https://git-scm.com/downloads)
 - [Python 3.x](https://www.python.org/downloads/)
+- > **Note:** # No external dependencies required all imports use the Python standard library  .
 
 ### Installation
 
