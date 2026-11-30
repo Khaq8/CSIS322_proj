@@ -1,4 +1,4 @@
-# 💾 CSIS322_proj: TCP Quiz Game
+# 🌐 CSIS322_proj: TCP Quiz Game
 
 **Course:** CSIS 322  
 **Semester:** Fall 2026  
