@@ -82,5 +82,6 @@ TCP_Quiz_Game/
 ├── main.py
 ├── server.py
 ├── client.py
+├── requirements.txt
 └── server.log
 ```   
