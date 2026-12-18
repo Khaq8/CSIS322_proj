@@ -95,7 +95,6 @@ def start_clients(number=3):
 
     print("[MAIN] All client terminals opened!")
 
-
 def main():
     server = None
     try:
@@ -123,7 +122,6 @@ def main():
             server.wait()
 
         print("[MAIN] Program stopped.")
-
 
 if __name__ == "__main__":
     main()
